@@ -83,15 +83,4 @@ java -cp out/module-5 CLDemo one two three
 
 For classes declared in a named package, use the fully qualified class name. The compiled output directory must be on the classpath.
 
-## Compilation status
 
-All **309 Java files** were compiled module by module with JDK 21, including the nested package directories in Module 8. All ten modules compiled successfully.
-
-See [`COMPILATION_REPORT.txt`](COMPILATION_REPORT.txt) for the validation details and notes about examples that intentionally demonstrate errors or are still incomplete.
-
-## Notes
-
-- `ArrayErr.java` is an intentional runtime-error demonstration; running it as written throws an `ArrayIndexOutOfBoundsException`.
-- `BreakErr.java` and `StaticError.java` contain commented-out examples of code that would not compile if uncommented.
-- Several Module 10 file-I/O classes are currently empty class skeletons. They compile, but their demonstrations are not implemented yet.
-- The examples are intended to be studied and run individually. Compile one module at a time rather than compiling every `.java` file in a single command, because class names may be reused across modules.
