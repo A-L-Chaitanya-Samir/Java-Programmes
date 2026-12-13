@@ -1,0 +1,2 @@
+public class CompFiles3 {
+}
